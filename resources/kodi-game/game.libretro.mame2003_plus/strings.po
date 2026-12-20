@@ -1,0 +1,623 @@
+# game.libretro.mame2003_plus language file
+# Addon Name: game.libretro.mame2003_plus
+# Addon id: game.libretro.mame2003_plus
+# Addon Provider: libretro
+msgid ""
+msgstr ""
+"Project-Id-Version: game.libretro.mame2003_plus\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"POT-Creation-Date: 2021-08-26 23:13i\n"
+"PO-Revision-Date: 2024-12-28 23:11+0000\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"Language-Team: English (United States) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-mame2003_plus/en_US/>\n"
+"Language: en_us\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.9.2\n"
+
+msgctxt "Addon Summary"
+msgid "Arcade (MAME 2003-Plus)"
+msgstr ""
+
+msgctxt "Addon Description"
+msgid "Updated 2003 version of MAME (0.78) for libretro, with added support for over 350 additional games plus many fixes and improvements."
+msgstr ""
+
+# Empty string with ID 30000
+msgctxt "#30001"
+msgid "SH-3 Dynarec"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Restart core required. Recompile the SH-3 code of the Cave CV1000 games (on x86 and ARM hosts, 32 and 64-bit, that allow it), with the same results as the interpreter; turn it off to use the interpreter."
+msgstr ""
+
+msgctxt "#30003"
+msgid "Specify Neo Geo BIOS"
+msgstr ""
+
+msgctxt "#30004"
+msgid "Restart core required. Select alternative bios files."
+msgstr ""
+
+msgctxt "#30005"
+msgid "euro"
+msgstr ""
+
+msgctxt "#30006"
+msgid "euro-s1"
+msgstr ""
+
+msgctxt "#30007"
+msgid "us"
+msgstr ""
+
+msgctxt "#30008"
+msgid "us-e"
+msgstr ""
+
+msgctxt "#30009"
+msgid "asia"
+msgstr ""
+
+msgctxt "#30010"
+msgid "japan"
+msgstr ""
+
+msgctxt "#30011"
+msgid "japan-s2"
+msgstr ""
+
+msgctxt "#30012"
+msgid "unibios40"
+msgstr ""
+
+msgctxt "#30013"
+msgid "unibios33"
+msgstr ""
+
+msgctxt "#30014"
+msgid "unibios20"
+msgstr ""
+
+msgctxt "#30015"
+msgid "unibios13"
+msgstr ""
+
+msgctxt "#30016"
+msgid "unibios11"
+msgstr ""
+
+msgctxt "#30017"
+msgid "unibios10"
+msgstr ""
+
+msgctxt "#30018"
+msgid "debug"
+msgstr ""
+
+msgctxt "#30019"
+msgid "asia-aes"
+msgstr ""
+
+msgctxt "#30020"
+msgid "MIPS Dynarec"
+msgstr ""
+
+msgctxt "#30021"
+msgid "Restart core required. Use the MIPS recompiler where supported; disable to use the interpreter."
+msgstr ""
+
+msgctxt "#30022"
+msgid "ADSP Dynarec"
+msgstr ""
+
+msgctxt "#30023"
+msgid "Restart core required. Recompile the sound DSP (ADSP-2100 family) code (offered only for the games that support it, on x86 and ARM hosts, 32 and 64-bit, that allow it); turn it off to use the interpreter."
+msgstr ""
+
+msgctxt "#30024"
+msgid "Specify Sega ST-V BIOS"
+msgstr ""
+
+msgctxt "#30025"
+msgid "japana"
+msgstr ""
+
+msgctxt "#30026"
+msgid "japan_b"
+msgstr ""
+
+msgctxt "#30027"
+msgid "taiwan"
+msgstr ""
+
+msgctxt "#30028"
+msgid "europe"
+msgstr ""
+
+msgctxt "#30029"
+msgid "SH-2 Dynarec"
+msgstr ""
+
+msgctxt "#30030"
+msgid "Restart core required. Recompile the SH-2 code (offered only for the games that support it, on x86 and ARM hosts, 32 and 64-bit, that allow it); turn it off to use the interpreter."
+msgstr ""
+
+msgctxt "#30031"
+msgid "Threaded Video"
+msgstr ""
+
+msgctxt "#30032"
+msgid "ST-V and Namco System 22: draw the screen in horizontal bands on several threads (same picture, faster on multi-core hosts)."
+msgstr ""
+
+msgctxt "#30033"
+msgid "2"
+msgstr ""
+
+msgctxt "#30034"
+msgid "3"
+msgstr ""
+
+msgctxt "#30035"
+msgid "4"
+msgstr ""
+
+msgctxt "#30036"
+msgid "System"
+msgstr ""
+
+msgctxt "#30037"
+msgid "Configure system options."
+msgstr ""
+
+msgctxt "#30038"
+msgid "Skip Disclaimer"
+msgstr ""
+
+msgctxt "#30039"
+msgid "Bypasses a copyright warning from being displayed when loading content."
+msgstr ""
+
+msgctxt "#30040"
+msgid "Skip Warnings"
+msgstr ""
+
+msgctxt "#30041"
+msgid "Bypasses a warning message from being displayed when loading content containing known issues."
+msgstr ""
+
+msgctxt "#30042"
+msgid "Display MAME Menu"
+msgstr ""
+
+msgctxt "#30043"
+msgid "Toggles the visibility of the internal MAME menu."
+msgstr ""
+
+msgctxt "#30044"
+msgid "Legacy Remapping"
+msgstr ""
+
+msgctxt "#30045"
+msgid "Restart core required. Enables MAME menu input remapping."
+msgstr ""
+
+msgctxt "#30046"
+msgid "Autosave Hiscore"
+msgstr ""
+
+msgctxt "#30047"
+msgid "Recommended to use default which will save the hiscore when closing content. Recursively will save repeatedly the entire time during gameplay. Disabled will bypass the use of the hiscore.dat file entirely."
+msgstr ""
+
+msgctxt "#30048"
+msgid "recursively"
+msgstr ""
+
+msgctxt "#30049"
+msgid "NVRAM Bootstraps"
+msgstr ""
+
+msgctxt "#30050"
+msgid "Used to automatically initialize games that otherwise require special startup procedures or configurations."
+msgstr ""
+
+msgctxt "#30051"
+msgid "Locate System Files Within a Subfolder"
+msgstr ""
+
+msgctxt "#30052"
+msgid "Locate Save Files Within a Subfolder"
+msgstr ""
+
+msgctxt "#30053"
+msgid "Input"
+msgstr ""
+
+msgctxt "#30054"
+msgid "Configure input options."
+msgstr ""
+
+msgctxt "#30055"
+msgid "X-Y Device"
+msgstr ""
+
+msgctxt "#30056"
+msgid "Selects a specific x-y coordinates input device to read."
+msgstr ""
+
+msgctxt "#30057"
+msgid "mouse"
+msgstr ""
+
+msgctxt "#30058"
+msgid "pointer"
+msgstr ""
+
+msgctxt "#30059"
+msgid "lightgun"
+msgstr ""
+
+msgctxt "#30060"
+msgid "Input Interface"
+msgstr ""
+
+msgctxt "#30061"
+msgid "Configures which input types are being read."
+msgstr ""
+
+msgctxt "#30062"
+msgid "4-Way Joystick Emulation on 8-Way Joysticks"
+msgstr ""
+
+msgctxt "#30063"
+msgid "Emulates a joystick restricted to 4-way movement in 4-way games, either by ignoring diagonals altogether or simulating a joystick rotated by 45 degrees (in games like Q*bert)."
+msgstr ""
+
+msgctxt "#30064"
+msgid "Show Lightgun Crosshairs"
+msgstr ""
+
+msgctxt "#30065"
+msgid "Displays a generic crosshair for each player."
+msgstr ""
+
+msgctxt "#30066"
+msgid "Lightgun Crosshair Appearance"
+msgstr ""
+
+msgctxt "#30067"
+msgid "Changes the appearance of the crosshairs for each player."
+msgstr ""
+
+msgctxt "#30068"
+msgid "Share 2 Player Dial Controls Across One X/Y Device"
+msgstr ""
+
+msgctxt "#30069"
+msgid "Swap X and Y Dial Axis"
+msgstr ""
+
+msgctxt "#30070"
+msgid "When enabled, the X axis will be returned for the Y axis and vice versa. This is useful when the device is improperly wired or the device does not support this feature in software."
+msgstr ""
+
+msgctxt "#30071"
+msgid "Dip Switch/Cheat Input Ports"
+msgstr ""
+
+msgctxt "#30072"
+msgid "Used to display fake dip switches and input control options within the MAME menu when available."
+msgstr ""
+
+msgctxt "#30073"
+msgid "Use Lightgun as an Analog Stick"
+msgstr ""
+
+msgctxt "#30074"
+msgid "Restart core required. Allows the input from a lightgun to override games which use analog sticks."
+msgstr ""
+
+msgctxt "#30075"
+msgid "Allow Input Button to Act as a Toggle Switch"
+msgstr ""
+
+msgctxt "#30076"
+msgid "Disable to use actual hardware such as a fixed position high/low shifter."
+msgstr ""
+
+msgctxt "#30077"
+msgid "Center Joystick Axis for Digital Controls"
+msgstr ""
+
+msgctxt "#30078"
+msgid "Emulates the center position of an analog joystick when using digital controls. Automatically returns the center position when no direction is being applied."
+msgstr ""
+
+msgctxt "#30079"
+msgid "Audio"
+msgstr ""
+
+msgctxt "#30080"
+msgid "Configure audio options."
+msgstr ""
+
+msgctxt "#30081"
+msgid "Use Samples"
+msgstr ""
+
+msgctxt "#30082"
+msgid "Restart core required. Allow audio sample files to be loaded when provided in the samples directory."
+msgstr ""
+
+msgctxt "#30083"
+msgid "Use CD Soundtrack"
+msgstr ""
+
+msgctxt "#30084"
+msgid "Restart core required. Replace original hardware sounds with optional audio sample files when provided in the samples directory."
+msgstr ""
+
+msgctxt "#30085"
+msgid "Sample Rate"
+msgstr ""
+
+msgctxt "#30086"
+msgid "Number of audio samples taken per second. Higher rates provide better quality audio."
+msgstr ""
+
+msgctxt "#30087"
+msgid "8000 Hz"
+msgstr ""
+
+msgctxt "#30088"
+msgid "11025 Hz"
+msgstr ""
+
+msgctxt "#30089"
+msgid "22050 Hz"
+msgstr ""
+
+msgctxt "#30090"
+msgid "30000 Hz"
+msgstr ""
+
+msgctxt "#30091"
+msgid "44100 Hz"
+msgstr ""
+
+msgctxt "#30092"
+msgid "48000 Hz"
+msgstr ""
+
+msgctxt "#30093"
+msgid "Video"
+msgstr ""
+
+msgctxt "#30094"
+msgid "Configure video options."
+msgstr ""
+
+msgctxt "#30095"
+msgid "Brightness"
+msgstr ""
+
+msgctxt "#30096"
+msgid "Modifies the brightness level being used."
+msgstr ""
+
+msgctxt "#30097"
+msgid "Gamma Correction"
+msgstr ""
+
+msgctxt "#30098"
+msgid "Modifies the gamma level being used."
+msgstr ""
+
+msgctxt "#30099"
+msgid "TATE Mode"
+msgstr ""
+
+msgctxt "#30100"
+msgid "When enabled, the display will be rotated to the orientation used by actual hardware."
+msgstr ""
+
+msgctxt "#30101"
+msgid "Frameskip"
+msgstr ""
+
+msgctxt "#30102"
+msgid "Skips a number of frames from being displayed. Can be used to squeeze performance out of lower spec platforms."
+msgstr ""
+
+msgctxt "#30103"
+msgid "auto aggressive"
+msgstr ""
+
+msgctxt "#30104"
+msgid "auto max"
+msgstr ""
+
+msgctxt "#30105"
+msgid "1"
+msgstr ""
+
+msgctxt "#30106"
+msgid "5"
+msgstr ""
+
+msgctxt "#30107"
+msgid "6"
+msgstr ""
+
+msgctxt "#30108"
+msgid "7"
+msgstr ""
+
+msgctxt "#30109"
+msgid "8"
+msgstr ""
+
+msgctxt "#30110"
+msgid "9"
+msgstr ""
+
+msgctxt "#30111"
+msgid "10"
+msgstr ""
+
+msgctxt "#30112"
+msgid "11"
+msgstr ""
+
+msgctxt "#30113"
+msgid "TX-1 / Buggy Boy Screens"
+msgstr ""
+
+msgctxt "#30114"
+msgid "Restart core required. The cockpit cabinets of TX-1 and Buggy Boy have three screens: show them side by side, or only the middle one."
+msgstr ""
+
+msgctxt "#30115"
+msgid "Artwork"
+msgstr ""
+
+msgctxt "#30116"
+msgid "Configure artwork options."
+msgstr ""
+
+msgctxt "#30117"
+msgid "Display Artwork"
+msgstr ""
+
+msgctxt "#30118"
+msgid "Restart core required. Used to display custom artwork when available."
+msgstr ""
+
+msgctxt "#30119"
+msgid "Resolution Multiplier"
+msgstr ""
+
+msgctxt "#30120"
+msgid "Restart core required. Multiplies the rendered resolution by the selected overscale value."
+msgstr ""
+
+msgctxt "#30121"
+msgid "Hardcoded Overlay Opacity"
+msgstr ""
+
+msgctxt "#30122"
+msgid "Restart core required."
+msgstr ""
+
+msgctxt "#30123"
+msgid "0"
+msgstr ""
+
+msgctxt "#30124"
+msgid "12"
+msgstr ""
+
+msgctxt "#30125"
+msgid "13"
+msgstr ""
+
+msgctxt "#30126"
+msgid "14"
+msgstr ""
+
+msgctxt "#30127"
+msgid "15"
+msgstr ""
+
+msgctxt "#30128"
+msgid "16"
+msgstr ""
+
+msgctxt "#30129"
+msgid "17"
+msgstr ""
+
+msgctxt "#30130"
+msgid "18"
+msgstr ""
+
+msgctxt "#30131"
+msgid "19"
+msgstr ""
+
+msgctxt "#30132"
+msgid "20"
+msgstr ""
+
+msgctxt "#30133"
+msgid "21"
+msgstr ""
+
+msgctxt "#30134"
+msgid "22"
+msgstr ""
+
+msgctxt "#30135"
+msgid "23"
+msgstr ""
+
+msgctxt "#30136"
+msgid "24"
+msgstr ""
+
+msgctxt "#30137"
+msgid "25"
+msgstr ""
+
+msgctxt "#30138"
+msgid "50"
+msgstr ""
+
+msgctxt "#30139"
+msgid "70"
+msgstr ""
+
+msgctxt "#30140"
+msgid "Vector"
+msgstr ""
+
+msgctxt "#30141"
+msgid "Configure vector options."
+msgstr ""
+
+msgctxt "#30142"
+msgid "Resolution"
+msgstr ""
+
+msgctxt "#30143"
+msgid "Renders at the selected resolution for greater precision."
+msgstr ""
+
+msgctxt "#30144"
+msgid "Antialiasing"
+msgstr ""
+
+msgctxt "#30145"
+msgid "Beam Width"
+msgstr ""
+
+msgctxt "#30146"
+msgid "Only used with antialiasing."
+msgstr ""
+
+msgctxt "#30147"
+msgid "Translucency"
+msgstr ""
+
+msgctxt "#30148"
+msgid "Flicker"
+msgstr ""
+
+msgctxt "#30149"
+msgid "Intensity"
+msgstr ""

@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings version="1">
+	<section id="game.libretro.fbneo">
+		<category id="general" label="128">
+			<group id="1">
+				<setting id="fbneo-allow-patched-romsets" type="string" label="30001" help="30002">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-cpu-speed-adjust" type="string" label="30003" help="30004">
+					<level>0</level>
+					<default>100%</default>
+					<constraints>
+						<options>
+							<option>25%</option>
+							<option>26%</option>
+							<option>27%</option>
+							<option>28%</option>
+							<option>29%</option>
+							<option>30%</option>
+							<option>31%</option>
+							<option>32%</option>
+							<option>33%</option>
+							<option>34%</option>
+							<option>35%</option>
+							<option>36%</option>
+							<option>37%</option>
+							<option>38%</option>
+							<option>39%</option>
+							<option>40%</option>
+							<option>41%</option>
+							<option>42%</option>
+							<option>43%</option>
+							<option>44%</option>
+							<option>45%</option>
+							<option>46%</option>
+							<option>47%</option>
+							<option>48%</option>
+							<option>49%</option>
+							<option>50%</option>
+							<option>51%</option>
+							<option>52%</option>
+							<option>53%</option>
+							<option>54%</option>
+							<option>55%</option>
+							<option>56%</option>
+							<option>57%</option>
+							<option>58%</option>
+							<option>59%</option>
+							<option>60%</option>
+							<option>61%</option>
+							<option>62%</option>
+							<option>63%</option>
+							<option>64%</option>
+							<option>65%</option>
+							<option>66%</option>
+							<option>67%</option>
+							<option>68%</option>
+							<option>69%</option>
+							<option>70%</option>
+							<option>71%</option>
+							<option>72%</option>
+							<option>73%</option>
+							<option>74%</option>
+							<option>75%</option>
+							<option>76%</option>
+							<option>77%</option>
+							<option>78%</option>
+							<option>79%</option>
+							<option>80%</option>
+							<option>81%</option>
+							<option>82%</option>
+							<option>83%</option>
+							<option>84%</option>
+							<option>85%</option>
+							<option>86%</option>
+							<option>87%</option>
+							<option>88%</option>
+							<option>89%</option>
+							<option>90%</option>
+							<option>91%</option>
+							<option>92%</option>
+							<option>93%</option>
+							<option>94%</option>
+							<option>95%</option>
+							<option>96%</option>
+							<option>97%</option>
+							<option>98%</option>
+							<option>99%</option>
+							<option>100%</option>
+							<option>105%</option>
+							<option>110%</option>
+							<option>115%</option>
+							<option>120%</option>
+							<option>125%</option>
+							<option>130%</option>
+							<option>135%</option>
+							<option>140%</option>
+							<option>145%</option>
+							<option>150%</option>
+							<option>155%</option>
+							<option>160%</option>
+							<option>165%</option>
+							<option>170%</option>
+							<option>175%</option>
+							<option>180%</option>
+							<option>185%</option>
+							<option>190%</option>
+							<option>195%</option>
+							<option>200%</option>
+							<option>210%</option>
+							<option>220%</option>
+							<option>230%</option>
+							<option>240%</option>
+							<option>250%</option>
+							<option>260%</option>
+							<option>270%</option>
+							<option>280%</option>
+							<option>290%</option>
+							<option>300%</option>
+							<option>310%</option>
+							<option>320%</option>
+							<option>330%</option>
+							<option>340%</option>
+							<option>350%</option>
+							<option>360%</option>
+							<option>370%</option>
+							<option>380%</option>
+							<option>390%</option>
+							<option>400%</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-diagnostic-input" type="string" label="30005" help="30006">
+					<level>0</level>
+					<default>Hold Start</default>
+					<constraints>
+						<options>
+							<option label="231">None</option>
+							<option label="30007">Hold Start</option>
+							<option label="30008">Start + A + B</option>
+							<option label="30009">Hold Start + A + B</option>
+							<option label="30010">Start + L + R</option>
+							<option label="30011">Hold Start + L + R</option>
+							<option label="30012">Hold Select</option>
+							<option label="30013">Select + A + B</option>
+							<option label="30014">Hold Select + A + B</option>
+							<option label="30015">Select + L + R</option>
+							<option label="30016">Hold Select + L + R</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-hiscores" type="string" label="30017" help="30018">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="video" label="30019" help="30020">
+			<group id="1">
+				<setting id="fbneo-force-60hz" type="string" label="30021" help="30022">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-resolution" type="string" label="30023" help="30024">
+					<level>0</level>
+					<default>640x480</default>
+					<constraints>
+						<options>
+							<option>640x480</option>
+							<option>800x600</option>
+							<option>1024x768</option>
+							<option>1080x810</option>
+							<option>1280x960</option>
+							<option>1440x1080</option>
+							<option>1600x1200</option>
+							<option>1920x1440</option>
+							<option>2160x1620</option>
+							<option>2880x2160</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-allow-depth-32" type="string" label="30025" help="30026">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-vertical-mode" type="string" label="30027" help="30028">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+							<option label="30029">alternate</option>
+							<option label="30030">TATE</option>
+							<option label="30031">TATE alternate</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="audio" label="30032" help="30033">
+			<group id="1">
+				<setting id="fbneo-samplerate" type="string" label="30034" help="30035">
+					<level>0</level>
+					<default>48000</default>
+					<constraints>
+						<options>
+							<option>44100</option>
+							<option>48000</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-sample-interpolation" type="string" label="30036" help="30037">
+					<level>0</level>
+					<default>4-point 3rd order</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="30038">2-point 1st order</option>
+							<option label="30039">4-point 3rd order</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-fm-interpolation" type="string" label="30040" help="30041">
+					<level>0</level>
+					<default>4-point 3rd order</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="30039">4-point 3rd order</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-lowpass-filter" type="string" label="30042" help="30043">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="input" label="30044" help="30045">
+			<group id="1">
+				<setting id="fbneo-analog-speed" type="string" label="30046" help="30047">
+					<level>0</level>
+					<default>100%</default>
+					<constraints>
+						<options>
+							<option>25%</option>
+							<option>26%</option>
+							<option>27%</option>
+							<option>28%</option>
+							<option>29%</option>
+							<option>30%</option>
+							<option>31%</option>
+							<option>32%</option>
+							<option>33%</option>
+							<option>34%</option>
+							<option>35%</option>
+							<option>36%</option>
+							<option>37%</option>
+							<option>38%</option>
+							<option>39%</option>
+							<option>40%</option>
+							<option>41%</option>
+							<option>42%</option>
+							<option>43%</option>
+							<option>44%</option>
+							<option>45%</option>
+							<option>46%</option>
+							<option>47%</option>
+							<option>48%</option>
+							<option>49%</option>
+							<option>50%</option>
+							<option>51%</option>
+							<option>52%</option>
+							<option>53%</option>
+							<option>54%</option>
+							<option>55%</option>
+							<option>56%</option>
+							<option>57%</option>
+							<option>58%</option>
+							<option>59%</option>
+							<option>60%</option>
+							<option>61%</option>
+							<option>62%</option>
+							<option>63%</option>
+							<option>64%</option>
+							<option>65%</option>
+							<option>66%</option>
+							<option>67%</option>
+							<option>68%</option>
+							<option>69%</option>
+							<option>70%</option>
+							<option>71%</option>
+							<option>72%</option>
+							<option>73%</option>
+							<option>74%</option>
+							<option>75%</option>
+							<option>76%</option>
+							<option>77%</option>
+							<option>78%</option>
+							<option>79%</option>
+							<option>80%</option>
+							<option>81%</option>
+							<option>82%</option>
+							<option>83%</option>
+							<option>84%</option>
+							<option>85%</option>
+							<option>86%</option>
+							<option>87%</option>
+							<option>88%</option>
+							<option>89%</option>
+							<option>90%</option>
+							<option>91%</option>
+							<option>92%</option>
+							<option>93%</option>
+							<option>94%</option>
+							<option>95%</option>
+							<option>96%</option>
+							<option>97%</option>
+							<option>98%</option>
+							<option>99%</option>
+							<option>100%</option>
+							<option>105%</option>
+							<option>110%</option>
+							<option>115%</option>
+							<option>120%</option>
+							<option>125%</option>
+							<option>130%</option>
+							<option>135%</option>
+							<option>140%</option>
+							<option>145%</option>
+							<option>150%</option>
+							<option>155%</option>
+							<option>160%</option>
+							<option>165%</option>
+							<option>170%</option>
+							<option>175%</option>
+							<option>180%</option>
+							<option>185%</option>
+							<option>190%</option>
+							<option>195%</option>
+							<option>200%</option>
+							<option>210%</option>
+							<option>220%</option>
+							<option>230%</option>
+							<option>240%</option>
+							<option>250%</option>
+							<option>260%</option>
+							<option>270%</option>
+							<option>280%</option>
+							<option>290%</option>
+							<option>300%</option>
+							<option>310%</option>
+							<option>320%</option>
+							<option>330%</option>
+							<option>340%</option>
+							<option>350%</option>
+							<option>360%</option>
+							<option>370%</option>
+							<option>380%</option>
+							<option>390%</option>
+							<option>400%</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-socd" type="string" label="30048" help="30049">
+					<level>0</level>
+					<default>3</default>
+					<constraints>
+						<options>
+							<option label="30050">0</option>
+							<option label="30051">1</option>
+							<option label="30052">2</option>
+							<option label="30053">3</option>
+							<option label="30054">4</option>
+							<option label="30055">5</option>
+							<option label="30056">6</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-lightgun-crosshair-emulation" type="string" label="30057" help="30058">
+					<level>0</level>
+					<default>hide with lightgun device</default>
+					<constraints>
+						<options>
+							<option>hide with lightgun device</option>
+							<option>always hide</option>
+							<option>always show</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-rumble" type="string" label="30059" help="30060">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="neogeo" label="30061" help="30062">
+			<group id="1">
+				<setting id="fbneo-neogeo-mode" type="string" label="30063" help="30064">
+					<level>0</level>
+					<default>DIPSWITCH</default>
+					<constraints>
+						<options>
+							<option label="30065">DIPSWITCH</option>
+							<option label="30066">MVS_EUR</option>
+							<option label="30067">MVS_USA</option>
+							<option label="30068">MVS_JAP</option>
+							<option label="30069">AES_EUR</option>
+							<option label="30070">AES_JAP</option>
+							<option label="30071">UNIBIOS</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-memcard-mode" type="string" label="30072" help="30073">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="30074">shared</option>
+							<option label="30075">per-game</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-debug-dip-1-1" type="string" label="30076" help="30077">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-debug-dip-1-2" type="string" label="30078" help="30079">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-debug-dip-1-3" type="string" label="30080" help="30081">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-debug-dip-1-4" type="string" label="30082" help="30083">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-debug-dip-1-5" type="string" label="30084" help="30085">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-debug-dip-1-6" type="string" label="30086" help="30087">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-debug-dip-1-7" type="string" label="30088" help="30089">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-debug-dip-1-8" type="string" label="30090" help="30091">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-debug-dip-2-1" type="string" label="30092" help="30093">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-debug-dip-2-2" type="string" label="30094" help="30095">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-debug-dip-2-3" type="string" label="30096" help="30097">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-debug-dip-2-4" type="string" label="30098" help="30099">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-debug-dip-2-5" type="string" label="30100" help="30101">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-debug-dip-2-6" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-debug-dip-2-7" type="string" label="30104" help="30105">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="fbneo-debug-dip-2-8" type="string" label="30106" help="30107">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="frameskip" label="30108" help="30109">
+			<group id="1">
+				<setting id="fbneo-fixed-frameskip" type="string" label="30110" help="30111">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30112">0</option>
+							<option label="30113">1</option>
+							<option label="30114">2</option>
+							<option label="30115">3</option>
+							<option label="30116">4</option>
+							<option label="30117">5</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+	</section>
+</settings>

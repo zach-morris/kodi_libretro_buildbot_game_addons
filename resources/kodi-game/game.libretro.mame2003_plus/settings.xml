@@ -1,0 +1,645 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings version="1">
+	<section id="game.libretro.mame2003_plus">
+		<category id="general" label="128">
+			<group id="1">
+				<setting id="mame2003-plus_sh3_dynarec" type="string" label="30001" help="30002">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_neogeo_bios" type="string" label="30003" help="30004">
+					<level>0</level>
+					<default>default</default>
+					<constraints>
+						<options>
+							<option label="571">default</option>
+							<option label="30005">euro</option>
+							<option label="30006">euro-s1</option>
+							<option label="30007">us</option>
+							<option label="30008">us-e</option>
+							<option label="30009">asia</option>
+							<option label="30010">japan</option>
+							<option label="30011">japan-s2</option>
+							<option label="30012">unibios40</option>
+							<option label="30013">unibios33</option>
+							<option label="30014">unibios20</option>
+							<option label="30015">unibios13</option>
+							<option label="30016">unibios11</option>
+							<option label="30017">unibios10</option>
+							<option label="30018">debug</option>
+							<option label="30019">asia-aes</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_mips_dynarec" type="string" label="30020" help="30021">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_adsp_dynarec" type="string" label="30022" help="30023">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_stv_bios" type="string" label="30024" help="30004">
+					<level>0</level>
+					<default>default</default>
+					<constraints>
+						<options>
+							<option label="571">default</option>
+							<option label="30010">japan</option>
+							<option label="30025">japana</option>
+							<option label="30007">us</option>
+							<option label="30026">japan_b</option>
+							<option label="30027">taiwan</option>
+							<option label="30028">europe</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_sh2_dynarec" type="string" label="30029" help="30030">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_stv_video_threads" type="string" label="30031" help="30032">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="30033">2</option>
+							<option label="30034">3</option>
+							<option label="30035">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="cat_key_system" label="30036" help="30037">
+			<group id="1">
+				<setting id="mame2003-plus_skip_disclaimer" type="string" label="30038" help="30039">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_skip_warnings" type="string" label="30040" help="30041">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_display_setup" type="string" label="30042" help="30043">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_mame_remapping" type="string" label="30044" help="30045">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_autosave_hiscore" type="string" label="30046" help="30047">
+					<level>0</level>
+					<default>default</default>
+					<constraints>
+						<options>
+							<option label="571">default</option>
+							<option label="30048">recursively</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_nvram_bootstraps" type="string" label="30049" help="30050">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_core_sys_subfolder" type="string" label="30051">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_core_save_subfolder" type="string" label="30052">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="cat_key_input" label="30053" help="30054">
+			<group id="1">
+				<setting id="mame2003-plus_xy_device" type="string" label="30055" help="30056">
+					<level>0</level>
+					<default>mouse</default>
+					<constraints>
+						<options>
+							<option label="30057">mouse</option>
+							<option label="30058">pointer</option>
+							<option label="30059">lightgun</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_input_interface" type="string" label="30060" help="30061">
+					<level>0</level>
+					<default>simultaneous</default>
+					<constraints>
+						<options>
+							<option>simultaneous</option>
+							<option>retropad</option>
+							<option>keyboard</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_four_way_emulation" type="string" label="30062" help="30063">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_crosshair_enabled" type="string" label="30064" help="30065">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_crosshair_appearance" type="string" label="30066" help="30067">
+					<level>0</level>
+					<default>simple</default>
+					<constraints>
+						<options>
+							<option>simple</option>
+							<option>enhanced</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_dialsharexy" type="string" label="30068">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_dial_swap_xy" type="string" label="30069" help="30070">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_cheat_input_ports" type="string" label="30071" help="30072">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_override_ad_stick" type="string" label="30073" help="30074">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_input_toggle" type="string" label="30075" help="30076">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_digital_joy_centering" type="string" label="30077" help="30078">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="cat_key_audio" label="30079" help="30080">
+			<group id="1">
+				<setting id="mame2003-plus_use_samples" type="string" label="30081" help="30082">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_use_alt_sound" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_sample_rate" type="string" label="30085" help="30086">
+					<level>0</level>
+					<default>48000</default>
+					<constraints>
+						<options>
+							<option label="30087">8000</option>
+							<option label="30088">11025</option>
+							<option label="30089">22050</option>
+							<option label="30090">30000</option>
+							<option label="30091">44100</option>
+							<option label="30092">48000</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="cat_key_video" label="30093" help="30094">
+			<group id="1">
+				<setting id="mame2003-plus_brightness" type="string" label="30095" help="30096">
+					<level>0</level>
+					<default>1.0</default>
+					<constraints>
+						<options>
+							<option>0.2</option>
+							<option>0.3</option>
+							<option>0.4</option>
+							<option>0.5</option>
+							<option>0.6</option>
+							<option>0.7</option>
+							<option>0.8</option>
+							<option>0.9</option>
+							<option>1.0</option>
+							<option>1.1</option>
+							<option>1.2</option>
+							<option>1.3</option>
+							<option>1.4</option>
+							<option>1.5</option>
+							<option>1.6</option>
+							<option>1.7</option>
+							<option>1.8</option>
+							<option>1.9</option>
+							<option>2.0</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_gamma" type="string" label="30097" help="30098">
+					<level>0</level>
+					<default>1.0</default>
+					<constraints>
+						<options>
+							<option>0.5</option>
+							<option>0.6</option>
+							<option>0.7</option>
+							<option>0.8</option>
+							<option>0.9</option>
+							<option>1.0</option>
+							<option>1.1</option>
+							<option>1.2</option>
+							<option>1.3</option>
+							<option>1.4</option>
+							<option>1.5</option>
+							<option>1.6</option>
+							<option>1.7</option>
+							<option>1.8</option>
+							<option>1.9</option>
+							<option>2.0</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_tate_mode" type="string" label="30099" help="30100">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_frameskip" type="string" label="30101" help="30102">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="30105">1</option>
+							<option label="30033">2</option>
+							<option label="30034">3</option>
+							<option label="30035">4</option>
+							<option label="30106">5</option>
+							<option label="30107">6</option>
+							<option label="30108">7</option>
+							<option label="30109">8</option>
+							<option label="30110">9</option>
+							<option label="30111">10</option>
+							<option label="30112">11</option>
+							<option label="16316">auto</option>
+							<option label="30103">auto_aggressive</option>
+							<option label="30104">auto_max</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_tx1_screens" type="string" label="30113" help="30114">
+					<level>0</level>
+					<default>3 screens</default>
+					<constraints>
+						<options>
+							<option>3 screens</option>
+							<option>middle screen</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="cat_key_artwork" label="30115" help="30116">
+			<group id="1">
+				<setting id="mame2003-plus_display_artwork" type="string" label="30117" help="30118">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_art_resolution" type="string" label="30119" help="30120">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option>1</option>
+							<option>2</option>
+							<option>3</option>
+							<option>4</option>
+							<option>5</option>
+							<option>6</option>
+							<option>7</option>
+							<option>8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_art_overlay_opacity" type="string" label="30121" help="30122">
+					<level>0</level>
+					<default>default</default>
+					<constraints>
+						<options>
+							<option label="571">default</option>
+							<option label="30123">0</option>
+							<option label="30105">1</option>
+							<option label="30033">2</option>
+							<option label="30034">3</option>
+							<option label="30035">4</option>
+							<option label="30106">5</option>
+							<option label="30107">6</option>
+							<option label="30108">7</option>
+							<option label="30109">8</option>
+							<option label="30110">9</option>
+							<option label="30111">10</option>
+							<option label="30112">11</option>
+							<option label="30124">12</option>
+							<option label="30125">13</option>
+							<option label="30126">14</option>
+							<option label="30127">15</option>
+							<option label="30128">16</option>
+							<option label="30129">17</option>
+							<option label="30130">18</option>
+							<option label="30131">19</option>
+							<option label="30132">20</option>
+							<option label="30133">21</option>
+							<option label="30134">22</option>
+							<option label="30135">23</option>
+							<option label="30136">24</option>
+							<option label="30137">25</option>
+							<option label="30138">50</option>
+							<option label="30139">70</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="cat_key_vector" label="30140" help="30141">
+			<group id="1">
+				<setting id="mame2003-plus_vector_resolution" type="string" label="30142" help="30143">
+					<level>0</level>
+					<default>1024x768</default>
+					<constraints>
+						<options>
+							<option>640x480</option>
+							<option>1024x768</option>
+							<option>1280x960</option>
+							<option>1440x1080</option>
+							<option>1600x1200</option>
+							<option>1707x1280</option>
+							<option>original</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_vector_antialias" type="string" label="30144">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_vector_beam_width" type="string" label="30145" help="30146">
+					<level>0</level>
+					<default>2</default>
+					<constraints>
+						<options>
+							<option>1</option>
+							<option>1.2</option>
+							<option>1.4</option>
+							<option>1.6</option>
+							<option>1.8</option>
+							<option>2</option>
+							<option>2.5</option>
+							<option>3</option>
+							<option>4</option>
+							<option>5</option>
+							<option>6</option>
+							<option>7</option>
+							<option>8</option>
+							<option>9</option>
+							<option>10</option>
+							<option>11</option>
+							<option>12</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_vector_translucency" type="string" label="30147">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_vector_flicker" type="string" label="30148">
+					<level>0</level>
+					<default>20</default>
+					<constraints>
+						<options>
+							<option>0</option>
+							<option>10</option>
+							<option>20</option>
+							<option>30</option>
+							<option>40</option>
+							<option>50</option>
+							<option>60</option>
+							<option>70</option>
+							<option>80</option>
+							<option>90</option>
+							<option>100</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="mame2003-plus_vector_intensity" type="string" label="30149">
+					<level>0</level>
+					<default>1.5</default>
+					<constraints>
+						<options>
+							<option>0.5</option>
+							<option>1</option>
+							<option>1.5</option>
+							<option>2</option>
+							<option>2.5</option>
+							<option>3</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+	</section>
+</settings>
